@@ -6,5 +6,7 @@ This doclet modifies the standard doclet in the following manners:
 * Shows nested types as nested within their parent types
 * Identifies interfaces, classes, and enums with icons.
 
+![sample](https://github.com/seancfoley/Functional-Doclet-for-Javadoc/blob/master/Functional%20Doclet%20for%20Javadoc/sample.png)
+
 Organizing the types in this manner provides a more functional perspective of the code.  Nested classes are functionally associated with their enclosing types.  The primary types of interest are clearly identified, and the remaining non-prinmary types are grouped together with throwable types separated.  Icons indicate interfaces, classes and enums rather than groupings.
 
