@@ -2,10 +2,9 @@ Standard Javadoc orders source by interfaces, classes, enums, exceptions and err
 
 This doclet modifies the standard doclet in the following manners:
 * Allows the usage of a custom.core annotation to denote those types of primary interest to readers
-* Divides the remaining types into just two categories, those types that are thrown and those that are not:
-1. Classes, Interfaces, and Enums 
-1. Exceptions and Errors
+* Divides the remaining types into just two categories, those types that are thrown (exceptions and errors) and those that are not (classes, interfaces, enums)
 * Shows nested types as nested within their parent types
 * Identifies interfaces, classes, and enums with icons.
 
-Organizing the types in this manner provides a more functional perspective of the code.  Nested classes are functionally associated with their enclosing types.  The primary types of interest are clearly identified, and the remaining non-prinmary types grouped together with only throwable types separated.
+Organizing the types in this manner provides a more functional perspective of the code.  Nested classes are functionally associated with their enclosing types.  The primary types of interest are clearly identified, and the remaining non-prinmary types are grouped together with throwable types separated.  Icons indicate interfaces, classes and enums rather than groupings.
+
